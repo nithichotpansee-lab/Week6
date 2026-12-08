@@ -3,7 +3,7 @@ export function productspage() {
     <div class="rounded-xl border border-slate-200 bg-white p-8 shadow-sm">
       <h1 class="text-2xl font-bold text-slate-900">รายการอุปกรณ์ไอที — I HAVE COM</h1>
       <p class="mt-2 text-slate-600">
-        หน้าแสดงรายการสินค้า การ์ดจอ ซีพียู ฮาร์ดแวร์ และอุปกรณ์เสริมพร้อมสเปกและราคา (เตรียมต่อยอดการ์ดสินค้าในสัปดาห์ถัดไป)
+        หน้าแสดงรายการสินค้า การ์ดจอ ซีพียู ฮาร์ดแวร์ และอุปกรณ์เสริมพร้อมสเปกและราคา
       </p>
       <div class="mt-6 flex flex-wrap gap-3">
         <a
